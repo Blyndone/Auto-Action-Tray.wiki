@@ -18,25 +18,25 @@
   - [Custom Vs Static Trays](Introduction-Advanced-Custom-Vs-Static-Trays)
   - [Custom Static Trays](Introduction-Advanced-Custom-Static-Trays)
 
-## [Settings](Settings)
+### [Settings](Settings)
 - [Layout](Settings-Layout)
 - [Features](Settings-Features)
 - [Performance](Settings-Performance)
 
-## [Tray Configuration](Tray-Configuration)
+### [Tray Configuration](Tray-Configuration)
 - [Theme](Tray-Configuration-Theme)
 - [Portrait Scale](Tray-Configuration-Portrait-Scale)
 - [Misc Tray Options](Tray-Configuration-Misc-Tray-Options)
 
-## [Item Configuration](Item-Configuration)
+### [Item Configuration](Item-Configuration)
 - [Targeting Logic](Item-Configuration-Targeting-Logic)
 
-## [Player](Player)
+### [Player](Player)
 - [Favorites](Player-Favorites)
 - [Stacked Tray](Player-Stacked-Tray)
 
-## [GM Features](GM-Features)
+### [GM Features](GM-Features)
 - [Multiattack](GM-Features-Multiattack)
 
-## [Compatibility](Compatibility)
-## [FAQ](FAQ)
+### [Compatibility](Compatibility)
+### [FAQ](FAQ)
