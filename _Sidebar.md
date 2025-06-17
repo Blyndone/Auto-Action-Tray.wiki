@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## [Introduction](Introduction)
+### [Introduction](Introduction)
 - [Basics](Introduction-Basics)
   - [Tray Config Buttons](Introduction-Basics-Tray-Config-Buttons)
   - [Tray Menu](Introduction-Basics-Tray-Menu)
