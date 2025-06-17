@@ -1,4 +1,8 @@
-* [Introduction](01_Introduction)
-* [Setup](02_Setup)
-* [Usage](03_Usage)
-* [Advanced Topics](04_Advanced_Topics)
+* [Home](Home)
+* Getting Started
+  * [Installation](01_Installation)
+  * [Configuration](02_Configuration)
+* Features
+  * [Basic Usage](03_Basic_Usage)
+  * [Advanced Usage](04_Advanced_Usage)
+* [FAQ](FAQ)
