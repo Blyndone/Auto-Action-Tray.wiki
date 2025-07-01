@@ -12,7 +12,7 @@
   - [Quick Dice Button](Introduction-Basics-Quick-Dice-Button)
   - [Combat Turn Tracker](Introduction-Basics-Combat-Turn-Tracker)
   - [Spell Symbols](Introduction-Basics-Spell-Symbols)
-  - [Tootips](Introduction-Basics-Tooltips)
+  - [Tooltips](Introduction-Basics-Tooltips)
 - [Advanced](Introduction-Advanced)
   - [Automatic Item Recognition](Introduction-Advanced-Automatic-Item-Recognition)
   - [Custom Vs Static Trays](Introduction-Advanced-Custom-Vs-Static-Trays)
