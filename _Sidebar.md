@@ -2,7 +2,7 @@
 
 ### [Introduction](Introduction)
 - [Basics](Introduction-Basics)
-  - [Tray Config Buttons](Introduction-Basics-Tray-Config-Buttons)
+  - [Tray Config Buttons](Tray-Config-Buttons)
   - [Tray Menu](Introduction-Basics-Tray-Menu)
   - [Item Context Menu](Introduction-Basics-Item-Context-Menu)
   - [Custom Trays](Introduction-Basics-Custom-Trays)
