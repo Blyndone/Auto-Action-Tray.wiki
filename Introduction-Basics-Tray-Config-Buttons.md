@@ -2,14 +2,26 @@
 
 Configuration Buttons Overview
 
-    Fast Forward – Skips spell slot and activity selection. Automatically uses the tray’s default spell level and the first available activity.
+Fast Forward
+Skips both spell slot selection and activity selection prompts. Automatically uses the tray’s default spell level and selects the first available activity. Useful for quickly executing common actions without interruptions.
 
-    Target Helper – Enables targeting after using an item, allowing you to select targets interactively.
+Target Helper
+Enables targeting immediately after using an item, allowing you to select targets interactively. Targeting behavior follows this precedence:
 
-    Tray Config – Opens the tray configuration menu for layout, behavior, and appearance settings.
+* The item’s individual targeting configuration
 
-    Range Boundary – Displays the item's range boundary when hovering over it.
+* Any hardcoded overrides
 
-    Minimize – Collapses the tray. You can restore it using the button in the bottom-left corner.
+* The default targeting derived from the item’s data
 
-    Lock – Prevents items from being moved within the tray.
+Tray Config
+Opens the tray configuration dialog, where you can customize the tray’s appearance and behavior. Options include theme selection, targeting color, portrait position and scale, and various tray-specific settings.
+
+Range Boundary
+Displays a visual indicator of an item's effective range when you hover over it. Helps verify target positioning before taking action.
+
+Minimize
+Collapses the tray to reduce screen clutter. You can restore it using the button in the lower-left corner of the screen.
+
+Lock
+Prevents items in the tray from being moved, reordered, or removed. Ideal for preserving tray layout during gameplay.
