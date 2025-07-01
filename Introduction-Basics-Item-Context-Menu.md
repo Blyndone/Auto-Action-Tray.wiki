@@ -1,4 +1,4 @@
-## Targeting Settings
+## Item Config Context Menu
 
 **Enable Target Helper** *(Default: Enabled)*  
 Overrides the use of the Target Helper. By default, it follows the tray's setting, but this option is useful if you need to specifically disable it for an item.
