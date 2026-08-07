@@ -1,6 +1,7 @@
 # [Home](Home)
 
 ### [Introduction](Introduction)
+- [Installation](Introduction-Installation)
 - [Basics](Introduction-Basics)
   - [Tray Config Buttons](Tray-Config-Buttons)
   - [Tray Menu](Introduction-Basics-Tray-Menu)
@@ -20,9 +21,11 @@
 - [Target Helper](Introduction-Target-Helper)
 
 ### [Settings](Settings)
-- [Layout](Settings-Layout)
-- [Features](Settings-Features)
-- [Performance](Settings-Performance)
+- [General](Settings-General)
+- [Appearance](Settings-Appearance)
+- [Targeting & Range](Settings-Targeting-And-Range)
+- [Item Use](Settings-Item-Use)
+- [Experimental](Settings-Experimental)
 
 ### [Tray Configuration](Tray-Configuration)
 - [Theme](Tray-Configuration-Theme)

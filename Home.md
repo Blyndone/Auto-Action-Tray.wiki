@@ -1,8 +1,22 @@
-# [Home](Home)
+# Auto Action Tray
+
+Auto Action Tray replaces the default Foundry hotbar with a dynamic, auto-sorted action tray for the **dnd5e** system. Every item, spell, skill, save, and condition your character has lives in one bar at the bottom of the screen, sorted into trays automatically, with tooltips that show damage ranges and a targeting workflow that draws lines to your targets for the whole table to see.
+
+**New here?** Read [Installation](Introduction-Installation), then [Basics](Introduction-Basics). Or run the built-in **Auto Action Tray Tour** from Foundry's *Tours* sidebar for a 17-step walkthrough of every control.
+
+| | |
+| --- | --- |
+| **Foundry VTT** | v13 (13.302 – 13.999) |
+| **Game System** | `dnd5e` 3.3.0 – 5.x |
+| **Required** | [libWrapper](https://foundryvtt.com/packages/lib-wrapper), [socketlib](https://foundryvtt.com/packages/socketlib) |
+| **Optional** | [Midi-QOL](https://foundryvtt.com/packages/midi-qol) (enables the Reaction Tray) |
+
+---
 
 ## [Introduction](Introduction)
+- [Installation](Introduction-Installation)
 - [Basics](Introduction-Basics)
-  - [Tray Config Buttons](Introduction-Basics-Tray-Config-Buttons)
+  - [Tray Config Buttons](Tray-Config-Buttons)
   - [Tray Menu](Introduction-Basics-Tray-Menu)
   - [Item Context Menu](Introduction-Basics-Item-Context-Menu)
   - [Custom Trays](Introduction-Basics-Custom-Trays)
@@ -20,9 +34,11 @@
 - [Target Helper](Introduction-Target-Helper)
 
 ## [Settings](Settings)
-- [Layout](Settings-Layout)
-- [Features](Settings-Features)
-- [Performance](Settings-Performance)
+- [General](Settings-General)
+- [Appearance](Settings-Appearance)
+- [Targeting & Range](Settings-Targeting-And-Range)
+- [Item Use](Settings-Item-Use)
+- [Experimental](Settings-Experimental)
 
 ## [Tray Configuration](Tray-Configuration)
 - [Theme](Tray-Configuration-Theme)
@@ -30,7 +46,7 @@
 - [Misc Tray Options](Tray-Configuration-Misc-Tray-Options)
 
 ## [Item Configuration](Item-Configuration)
-- [Targetting Logic](Item-Configuration-Targetting-Logic)
+- [Targeting Logic](Item-Configuration-Targeting-Logic)
 
 ## [Player](Player)
 - [Favorites](Player-Favorites)
@@ -41,3 +57,7 @@
 
 ## [Compatibility](Compatibility)
 ## [FAQ](FAQ)
+
+---
+
+Found a bug or have a feature request? Open an issue on the [issue tracker](https://github.com/Blyndone/Auto-Action-Tray/issues).
